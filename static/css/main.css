@@ -7,10 +7,10 @@
 
 /* Variables */
 :root {
-  --color-primary: #5E2751;
-  --color-primary-darker: #3A1832;
-  --color-primary-lighter: #BD60A8;
-  --color-primary-subtle: #F5E6F1;
+  --color-primary: #4F5F76;
+  --color-primary-darker: #3F4F66;
+  --color-primary-lighter: #5F6F86;
+  --color-primary-subtle: #e8eff6;
   --color-green: #01A63E;
   --color-green-darker: #016526;
   --color-red: #E73F3F;
@@ -36,9 +36,9 @@ html {
 body {
   background: var(--color-white);
   color: var(--color-black);
-  font: 300 1.25rem/1.75rem "Nunito", sans-serif;
+  font: 300 1.25rem/1.75rem "Lato", sans-serif;
   margin: 0 auto 1rem auto;
-  text-align: center;
+  text-align: left;
   font-synthesis: none;
   -moz-hanging-punctuation: first last allow-end;
   -ms-hanging-punctuation: first last allow-end;
@@ -57,10 +57,10 @@ section {
 }
 
 header {
-  color: var(--color-black);
-  background: var(--color-primary-subtle);
-  width: 80%;
-  border-radius: 5rem;
+  color: var(--color-white);
+  background: var(--color-primary);
+  width: 100%;
+  height: 5rem;
 }
 
 header figure {
@@ -78,13 +78,13 @@ header figcaption {
   line-height: 2rem;
 }
 
-header figcaption a {
-  color: var(--color-black);
+header a {
+  color: var(--color-white);
   text-decoration: none;
 }
 
-header figcaption a:hover {
-  color: var(--color-black);
+header a:hover {
+  color: var(--color-white);
   text-decoration: none;
 }
 
@@ -124,7 +124,7 @@ nav {
 }
 
 nav a {
-  color: var(--color-primary);
+  color: var(--color-white);
   display: block;
   padding: 0;
   text-decoration: none;
@@ -132,7 +132,7 @@ nav a {
 
 nav a:focus,
 nav a:hover {
-  color: var(--color-primary);
+  color: var(--color-white);
   text-decoration-color: var(--color-black);
 }
 
@@ -183,7 +183,7 @@ footer ul li a {
 ul,
 ol {
   list-style-position: inside;
-  margin: 0 0 0 1.5rem;
+  margin: 0 auto;
 }
 
 [dir="rtl"] ul,
@@ -220,15 +220,13 @@ blockquote {
 h1 {
   font-size: 2.25rem;
   font-weight: 600;
-  line-height: 3.25rem;
   margin: 0 0;
   animation: appear 2s;
   animation-fill-mode: both;
-  margin: inherit auto;
 }
 
 h1 a, h1 a:hover {
-  color: var(--color-black);
+  color: var(--color-white);
   text-decoration: none;
 }
 
@@ -236,7 +234,7 @@ h2 {
   font-size: 1.75rem;
   font-weight: 500;
   line-height: 2rem;
-  margin: 1rem auto 0rem auto;
+  margin: 1rem 0 0 0;
   max-width: 80%;
 }
 
@@ -401,13 +399,13 @@ header nav li:first-child {
 
 header nav a {
   text-decoration: none;
-  color: var(--color-primary);
+  color: var(--color-white);
 }
 
 header nav a:hover {
-  color: var(--color-primary);
+  color: var(--color-white);
   text-decoration: none;
-  border-bottom: 2px solid var(--color-black);
+  border-bottom: 2px solid var(--color-white);
 }
 
 form {
@@ -541,14 +539,6 @@ textarea {
   margin: 0rem auto 1rem auto;
   border-radius: 1rem;
   background-repeat: no-repeat;
-}
-
-.banner-grid {
-  background-image: url("/images/grid.svg");
-}
-
-.banner-dots {
-  background-image: url("/images/dots.svg");
 }
 
 .banner-takeover {
@@ -870,15 +860,6 @@ area {
     margin-top: 2rem;
   }
 
-  #world-map-static {
-    display: block;
-    width: 90%;
-  }
-
-  #world-map-interactive {
-    display: none;
-  }
-
 }
 /* end @media (min-width: 300px) */
 
@@ -894,33 +875,30 @@ area {
   }
 
   header {
-    width: 90%;
-    border-radius: 5rem;
+    width: 100%;
   }
 
   section {
     box-sizing: border-box;
-    /* width: 60rem; */
-    width: 100%;
+    width: 70%;
     margin: 0 auto 3rem auto;
   }
 
   p {
-    width: 50%;
     margin-left: auto;
     margin-right: auto;
   }
 
   nav {
-    width: 55%;
+    width: 65%;
     display: inline-flex;
     text-align: left;
-    color: var(--color-primary);
+    color: var(--color-white);
   }
 
   nav ul li {
     float: left;
-    margin: 0 1rem;
+    margin: 0 .75rem;
   }
 
   nav ul li a {
@@ -939,9 +917,8 @@ area {
 
   header {
     position: relative;
-    margin-top: 1rem;
-    width: 90%;
-    height: 3rem;
+    margin-top: 0rem;
+    width: 100%;
   }
 
   header figure {

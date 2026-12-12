@@ -8,4 +8,4 @@ DefaultContentLanguage = "en"
 security.allowContent = ['text/html','text/markdown']
 
 [params]
-  tagline = "Toward Sustainable AI for FOSS"
+  tagline = "Collective Action Toward Sustainable AI for FOSS"
