@@ -227,6 +227,10 @@ h1 {
   animation-fill-mode: both;
 }
 
+header h1 {
+  font-size: 3.25rem;
+}
+
 h1 a, h1 a:hover {
   color: var(--color-white);
   text-decoration: none;
@@ -394,10 +398,6 @@ nav li {
   text-align: center;
 }
 
-
-header nav li:first-child {
-  display: none;
-}
 
 header nav a {
   text-decoration: none;
@@ -630,172 +630,10 @@ textarea {
   float: none;
 }
 
-.burst-container {
-  float: none;
-  width: 100%;
-  margin: 0rem auto;
-}
-
-.burst {
-  background: var(--color-primary-lighter);
-  height: var(--burst-size);
-  width: var(--burst-size);
-  position: relative;
-  text-align: center;
-  margin: 3.25rem;
-  border-radius: 1rem;
-}
-
-.burst:before,
-.burst:after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  height: var(--burst-size);
-  width: var(--burst-size);
-  background-color: var(--color-primary-lighter);
-  border-radius: 1rem;
-}
-
-.burst:before {
-  transform: rotate(30deg);
-}
-
-.burst:after {
-  transform: rotate(60deg);
-}
-
-.burst .caption {
-  position: absolute;
-  top: calc(var(--burst-size) / 5);
-  margin: 0 auto;
-  width: var(--burst-size);
-  z-index: 900;
-  color: var(--color-white);
-  padding: 0.25rem;
-  transform: rotate(5deg);
-}
-
-.burst .caption h3 {
-  color: var(--color-white);
-  font-weight: bold;
-  font-size: 1.25rem;
-  line-height: 1.5rem;
-  margin: 0.5rem 0;
-}
-
-.burst .caption a {
-    color: var(--color-white);
-}
-
-.highlight {
-  background: var(--color-yellow);
-  border: 1px solid var(--color-grey);
-  border-radius: 3rem;
-  padding: 0 1rem;
-}
-
-/* Interactive Map */
-
-.map-container {
+.diagram {
   width: 100%;
   margin: 1rem auto;
 }
-
-#world-map-static {
-  display: block;
-  margin: auto;
-  width: 400px;
-}
-
-#world-map-interactive {
-  width: 797px;
-  height: 449px;
-  margin: auto;
-  display: block;
-}
-
-area {
-  display: block;
-  cursor: cell;
-}
-
-#infobox {
-  display: none;
-  font-size: .8rem;
-  line-height: 1rem;
-  padding: .5rem;
-  text-align: left;
-  width: 11rem;
-  border: 1px solid var(--color-grey);
-  border-radius: .5rem;
-  background-color: var(--color-white);
-}
-
-.language-info {
-  display: none;
-}
-
-.preview {
-  height: 30rem;
-  background: var(--color-grey-subtle);
-  width: 75%;
-  margin: 0 auto;
-  padding: 1rem;
-  border: 3px solid var(--color-grey-darker);
-  border-radius: .5rem;
-  /* white-space: pre; */
-  text-align: left;
-  overflow-x: auto;
-  text-wrap: wrap;
-  font-size: 1rem;
-}
-
-.version {
-  width: 75%;
-  margin: 0 auto;
-  padding: 1rem;
-  text-align: left;
-  text-wrap: wrap;
-  font-size: 1rem;
-}
-
-.preview p, .version p {
-  text-align: left;
-  width: 100%;
-  margin: 1rem 0;
-}
-
-.preview h1, .versiom h1 {
-  animation: none;
-  font-size: 1.75rem;
-  line-height: 1.75rem;
-  margin: 1.75rem 0;
-}
-
-.preview h2, .version h2 {
-  margin: 1.25rem 0;
-  width: auto;
-  font-size: 1.5rem;
-  line-height: 1.5rem;
-}
-
-.preview h3, .version h3 {
-  margin: 1.25rem 0;
-  width: auto;
-  font-size: 1.25rem;
-  line-height: 1.25rem;
-}
-
-.preview ul, .version ul {
-  margin: 0 0 0 0;
-}
-
-.preview li, .version li {
-  margin: 0;
-}
-
 @media (min-width: 300px) {
 
   body {
