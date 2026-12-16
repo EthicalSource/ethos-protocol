@@ -17,7 +17,7 @@ It is the latest addition to OES's "Ethical Stack", a set of tools and principle
 You can learn more about the Ethical Stack at [https://ethicalsource.dev/what-we-do/](https://ethicalsource.dev/what-we-do/).
 
 ## What do you mean by AI?
-By "AI", we mean "systems which have the capacitno y to process data and information in a way that resembles intelligent behaviour, and typically includes aspects of reasoning, learning, perception, prediction, planning or control."
+By "AI", we mean "systems which have the capacity to process data and information in a way that resembles intelligent behaviour, and typically includes aspects of reasoning, learning, perception, prediction, planning or control."
 This definition is derived from the UNESCO *Recommendation on the Ethics of Artificial Intelligence* (see [Bibliography](/bibliography)).
 
 ## How do you define AI ethics?
@@ -39,14 +39,15 @@ We believe that AI sustainability reflects the interconnectivity of foundational
 
 
 ## How do you define "protocol"?
-In simplest terms, a protocol is "a set of rules which have to be followed in the course of some activity" in order for that activity to be successful (Sharp, 2008, p. 1. See [Bibliography](/bibliography)).
+In simplest terms, a protocol is "a set of rules which have to be followed in the course of some activity" in order for that activity to be successful (Sharp, 2008, p. 1; see [Bibliography](/bibliography)).
 
-In a technical sense, a protocol sets the rules governing the exchange of messages between cooperating processes (Merlin, 1979. See [Bibliography](/bibliography)).
+In a technical sense, a protocol sets the rules governing the exchange of messages between cooperating processes (Merlin, 1979; see [Bibliography](/bibliography)).
 Well-known technical protocols include TCP/IP and HTTPS.
 
-Protocols may define procedures that must be followed for safety, such as emergency room protocols. Protocols can have a political sense (as in diplomatic norms), a social sense (as in the rules ofv etiquette), or a governance sense (as in a code of conduct).
+Protocols may define procedures that must be followed for safety, such as emergency room protocols.
+Protocols can have a political sense (as in diplomatic norms), a social sense (as in the rules of etiquette), or a governance sense (as in a code of conduct).
 
-But protocols can also “aid in achieving forms of generative collective action among participants perhaps not otherwise possible.” (Bennke and Schneider, 2025, p. 18. See [Bibliography](/bibliography)).
+But protocols can also “aid in achieving forms of generative collective action among participants perhaps not otherwise possible.” (Bennke and Schneider, 2025, p. 18; see [Bibliography](/bibliography)).
 
 ETHOS is a protocol in each of these senses.
 
@@ -68,9 +69,9 @@ ETHOS aims to provide a neutral, machine-readable protocol that AI harnesses can
 By working with independent, open source harness communities aligned with this work, we can begin to drive a standard for how AI tools, both within and beyond our control, are designed to respect the rules, values and ethics set forth by communities.
 Importantly, this work is not dependent on the participation of the major AI companies.
 
-#### Beyond technical enforcement: collective power
+### Beyond technical enforcement, what else will influence compliance?
 
-If widely adopted, such a protocol could compel AI companies to respond in ways that appeals to ethics, goodwill or obligation have not been able to achieve.
+If widely adopted, such a protocol could compel AI companies to respond in ways that appeal to ethics, goodwill or obligation have not been able to achieve.
 
 The opportunity is to move **from** “We have an AI policy or agreement” **to** “We are part of a movement, with a shared protocol through which we define how AI must align with our economic, ecological and social values.”
 
@@ -80,9 +81,11 @@ ETHOS is therefore not only a mechanism for enforcing community governance, but 
 
 ![Swiss cheese diagram](/images/swiss-cheese-diagram.png)
 
-#### Unsolved for the moment
+### How will ETHOS manage non-compliant use?
 
-As we've written - a compliant harnesses would enforce ETHOS, but not yet how communities would prevent non-compliant harnesses or agents from bypassing those rules; creating community norms and governance will help shape the answer to this as well; for example, you may not have access to an open source repository at all  - without community credentials or a compliant harness.
+We have addressed how compliant harnesses would enforce ETHOS, but not yet how communities could prevent non-compliant harnesses or agents from bypassing those rules.
+Creating community norms and governance will help shape the answer to this as well.
+For example, you may not have access to an open source repository without community credentials associated with a compliant harness.
 Ideas?
 Please join our Working Group!
 
