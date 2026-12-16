@@ -51,7 +51,7 @@ But protocols can also “aid in achieving forms of generative collective action
 
 ETHOS is a protocol in each of these senses.
 
-### How will the ETHOS Protocol be enforced from a technical standpoint, when it seems AI companies ignore things like robots.txt already?
+## How will the ETHOS Protocol be enforced from a technical standpoint, when it seems AI companies ignore things like robots.txt already?
 
 Technical enforcement would happen at the AI harness level.
 Harnesses are the clients or applications people use to interact with AI models.
@@ -69,7 +69,7 @@ ETHOS aims to provide a neutral, machine-readable protocol that AI harnesses can
 By working with independent, open source harness communities aligned with this work, we can begin to drive a standard for how AI tools, both within and beyond our control, are designed to respect the rules, values and ethics set forth by communities.
 Importantly, this work is not dependent on the participation of the major AI companies.
 
-### Beyond technical enforcement, what else will influence compliance?
+## Beyond technical enforcement, what else will influence compliance?
 
 If widely adopted, such a protocol could compel AI companies to respond in ways that appeal to ethics, goodwill or obligation have not been able to achieve.
 
@@ -81,7 +81,7 @@ ETHOS is therefore not only a mechanism for enforcing community governance, but 
 
 ![Swiss cheese diagram](/images/swiss-cheese-diagram.png)
 
-### How will ETHOS manage non-compliant use?
+## How will ETHOS manage non-compliant use?
 
 We have addressed how compliant harnesses would enforce ETHOS, but not yet how communities could prevent non-compliant harnesses or agents from bypassing those rules.
 Creating community norms and governance will help shape the answer to this as well.
