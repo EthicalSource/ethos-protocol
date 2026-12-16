@@ -72,7 +72,7 @@ Importantly, this work is not dependent on the participation of the major AI com
 
 If widely adopted, such a protocol could compel AI companies to respond in ways that appeals to ethics, goodwill or obligation have not been able to achieve.
 
-The opportunity is to move from *“We have an AI policy or agreement”* to *“We are part of a movement, with a shared protocol through which we define how AI must align with our economic, ecological and social values.”*
+The opportunity is to move **from** “We have an AI policy or agreement” **to** “We are part of a movement, with a shared protocol through which we define how AI must align with our economic, ecological and social values.”
 
 Through collective adoption, communities can create a point of economic leverage, changing the incentives for AI companies to align with community-defined values rather than relying on their willingness to do so.
 
@@ -80,7 +80,7 @@ ETHOS is therefore not only a mechanism for enforcing community governance, but 
 
 ![Swiss cheese diagram](/images/swiss-cheese-diagram.png)
 
-## Unsolved for the moment
+#### Unsolved for the moment
 
 As we've written - a compliant harnesses would enforce ETHOS, but not yet how communities would prevent non-compliant harnesses or agents from bypassing those rules; creating community norms and governance will help shape the answer to this as well; for example, you may not have access to an open source repository at all  - without community credentials or a compliant harness.
 Ideas?
