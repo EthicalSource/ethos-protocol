@@ -1,6 +1,7 @@
 +++
 title = "Frequently Asked Questions about the ETHOS Protocol"
 summary = "Learn the facts about the ETHOS Protocol."
+layout = "banner-grid"
 outputs = ["html"]
 +++
 
@@ -33,7 +34,7 @@ This is from the CHAOSS AI Alignment Working Group definition written by Emma Ir
 The United Nations Sustainable Development Goals define sustainability as "meeting the needs of the present without compromising the ability of future generations to meet theirs."
 
 According to AI ethicist and scholar Aimee van Wynsberghe, sustainable AI includes using factors like "data sources, power supplies, and infrastructures" as criteria for "measuring and reducing the carbon footprint from training and/or tuning an algorithm" (van Wynsberghe, 2021; see [Bibliography](/bibliography)).
-  
+
 We believe that AI sustainability reflects the interconnectivity of foundational social, economic, and ecological criteria.
 
 
