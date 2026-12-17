@@ -1,7 +1,6 @@
 +++
-title = "Frequently Asked Questions about Contributor Covenant"
-summary = "Learn the facts about Contributor Covenant."
-layout = "banner-grid"
+title = "Frequently Asked Questions about the ETHOS Protocol"
+summary = "Learn the facts about the ETHOS Protocol."
 outputs = ["html"]
 +++
 
