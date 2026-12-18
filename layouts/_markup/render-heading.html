@@ -1,0 +1,19 @@
+{{/*
+    render-heading.html — Markdown heading render hook
+
+    Appends a clickable 🔗 link to every Markdown heading. Clicking the
+    link navigates to the heading and puts its fragment URL in the
+    address bar, ready to copy and share. The link is styled by the
+    `.hanchor` class in static/css/main.css and is always visible so it
+    stays discoverable on touch devices and for keyboard users.
+
+    Hugo calls this hook for every Markdown heading, providing:
+      .Level — the heading level (1-6)
+      .Anchor — the id attribute, auto-generated unless the heading
+                text supplies an explicit one, e.g. {#my-stable-id}
+      .Text — the heading's rendered inline HTML
+
+    Headings in raw-HTML content files do not pass through this hook;
+    only Markdown headings are affected.
+*/}}
+<h{{ .Level }} id="{{ .Anchor }}">{{ .Text }}&nbsp;<a class="hanchor" href="#{{ .Anchor }}" aria-label="Link to section: {{ .Text | plainify }}">🔗</a></h{{ .Level }}>
