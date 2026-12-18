@@ -1,12 +1,65 @@
 # Contributing
 
-LLM-generated code, content, design, issues, bug reports, or similar kinds of interactions or direct contributions are not welcome. Other uses of LLM or related technologies must be disclosed. If in doubt, disclose.
-
 Please feel free to submit pull requests or open issues to improve this resource.
 
 If you're new to contributing to projects hosted on Github, or need a refresher, you may find [How to make your first pull request on GitHub](https://www.freecodecamp.org/news/how-to-make-your-first-pull-request-on-github-3/) a useful resource.
 
 Check the [issues](https://github.com/EthicalSource/ethos-protocol/issues) for the latest discussions. If your question, concern, or suggestion is not already listed, please open a new issue using the **New Issue** button, and select either the **🪲Bug Report** or **💡Feature Request** template.
+
+## Responsible AI use
+
+We welcome AI-assisted contributions when the human behind them stays accountable for the result.
+This section describes what responsible, ethical AI use looks like in this repository.
+The [AGENTS.md](AGENTS.md) file gives harness-neutral guidance to AI coding agents working here; it must never contradict this section, and where the two disagree, this section wins.
+
+### Human accountability
+
+The contributor, not the tool, is responsible for every contribution.
+Review AI-assisted work before submitting it, verify that it is correct, and make sure you could explain every part of it if asked.
+Every submission must meet the project's standards for quality, licensing, and utility, no matter how it was produced.
+
+### Scope of changes
+
+Small, focused, human-reviewed changes are strongly encouraged, especially from new contributors.
+Large, sweeping AI-assisted changes are reserved for maintainers.
+Even maintainers should approach large changes with caution: discuss the approach and get agreement from other maintainers before undertaking one, because sweeping changes made without discussion are not a best practice in open source.
+Broad, unsolicited changes are likely to be closed without much review.
+
+### Editorial and governance boundaries
+
+AI tools are discouraged for generating substantive site content; using them to proofread and edit for English spelling and grammar is appropriate.
+Governance decisions are off-limits to AI.
+Changes to `GOVERNANCE.md` must be written and edited by humans; AI may be used to brainstorm and suggest ideas, but never to write or edit governance text on a human's behalf.
+
+### Disclosure
+
+Disclose AI use whenever you use it.
+If in doubt, disclose.
+There is no penalty for over-disclosing.
+
+In git commits, add an `Assisted-by:` trailer to the commit message:
+
+```
+Assisted-by: LLM-gen-AI and AI coding agents
+```
+
+Naming the specific model, version, and context window is welcome but not required.
+
+The same rule extends to GitHub.
+Any AI-generated text posted through the GitHub API, the GitHub MCP server, or an AI agent acting on your behalf — issues, pull requests, comments, and reviews — must disclose that it was AI-generated.
+Append this line to the generated text, replacing `<MY_USERNAME>` with your GitHub username, after you have reviewed the content:
+
+```
+<sub>_Generated with LLM-gen-AI assistance, reviewed by @<MY_USERNAME>_.</sub>
+```
+
+Metadata-only actions that generate no text or comments (for example, adding a label to an issue) do not require disclosure.
+
+### Data preservation
+
+Published URLs, heading anchors, downloads, and other referenced material are load-bearing.
+Do not remove or relocate content without a valid, documented reason.
+Never delete or purge content implicitly — through a file move, a configuration change, or a template change that silently drops material from the site — without explicit consent from a maintainer.
 
 ## We respect and appreciate different kinds of contributions
 
