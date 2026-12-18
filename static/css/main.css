@@ -248,6 +248,44 @@ h2 {
   margin-top: 3rem;
 }
 
+.faq-item {
+  margin-top: 3rem;
+  position: relative;
+}
+
+.faq-item summary {
+  cursor: pointer;
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 2rem;
+  list-style: none;
+  max-width: 80%;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::before {
+  content: "+";
+  display: inline-block;
+  width: 1.5rem;
+}
+
+.faq-item details[open] summary::before {
+  content: "−";
+}
+
+.faq-item details[open] summary {
+  padding-bottom: .75rem;
+}
+
+.faq-anchor {
+  position: absolute;
+  right: 20%;
+  top: 0.25rem;
+}
+
 h3 {
   font-size: 1.75rem;
   line-height: 2.25rem;
