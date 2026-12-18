@@ -2,4 +2,19 @@
 <section>
 {{ .Content }}
 </section>
+{{ if eq .File.BaseFileName "faq" }}
+<script>
+  (() => {
+    const openQuestionForHash = () => {
+      const question = document.getElementById(window.location.hash.slice(1));
+      if (question && question.tagName === "DETAILS") {
+        question.open = true;
+      }
+    };
+
+    window.addEventListener("hashchange", openQuestionForHash);
+    openQuestionForHash();
+  })();
+</script>
+{{ end }}
 {{ end }}
